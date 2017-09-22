@@ -1,0 +1,9 @@
+MVP - Dean is driving across country with his friends. Since Dean is driving, he can’t use his phone to play music that everyone would enjoy and can’t decide who should be in charge of the aux cord. Luckily, Dean knows of an amazing app called Moose that solves this problem. Before he starts his journey, he creates a room for his friends to join. He says, “Hey friends, join my room on Moose. You can add your favorite songs to the queue and there will be no disputes over the music on our road trip.” They all join the room, add their favorite songs effortlessly, and enjoy their cross country road trip.
+
+Upvote/Downvote add on -  One of Dean’s friends adds a song to the queue. Everyone else in the car doesn’t want to hear that song since it is terrible. If over 50% of the room population downvotes the song, then the song will be removed from the queue. Another friend adds a song to the queue that everyone wants to hear. Everyone in the room upvotes the song and that song moves up the queue.
+
+Room Admin add on - Dean, being the creator of the room, has special privileges. He sees a song he really likes and wants to hear the song right away. He can move this song directly to the front of the queue. Also, if a friend leaves and forgets to leave the room, then Dean will be able to remove him from the room himself as the room admin.
+
+Previously played songs add on - The friends in the car were not paying attention to the song that just finished playing. They all liked the song and wish they knew the name of the song so they could listen to it again later. The previously played section would solve this dilemma and display any songs that were previously played in the room. 
+
+Public rooms add on - Rooms by default are private and need a code to join. A public room would allow anyone to join. A user could search for a room based on its name, its genre, or be shown rooms nearby their current location.
