@@ -4,7 +4,7 @@ Moose is a web application that allows you to stream music with others effortles
 # Prerequisites 
 **Important**
 
-Before running, please ensure that Node.JS (we have been developing with v8.5.0) and MYSQL (v5.7.10)are installed on your machine. You will need to have a **MYSQL root user with the username 'root' and with a password 'password'**. Our development and testing were performed primarily on macOS Sierra, but the following instructions should work for any *nix system.
+Before running, please ensure that Node.JS (we have been developing with v8.5.0) and MYSQL (v5.7.10) are installed on your machine. You will need to have a **MYSQL root user with the username 'root' and with a password 'password'**. Our development and testing were performed primarily on macOS Sierra, but the following instructions should work for any *nix system.
 
 You will also need a YouTube search API key to make requests. You can register for an API key [here.](https://console.developers.google.com/apis/credentials) Once on the Google APIs page, click the "Create Credentials" button and select "API key". 
 
