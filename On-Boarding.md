@@ -63,4 +63,4 @@ Once you have a 'help wanted' issue you would like to work on, **create a branch
 
 # Creating an Issue
 
-If you have found an issue, you can report it [here](https://github.com/jbkuczma/moose/issues). There are numerous labels to describe what the issue is about, please use them. Also add your issue to the **collaboration** milestone.
+If you have found an issue, you can report it [here](https://github.com/jbkuczma/moose/issues). There are numerous labels to describe what the issue is about, please use them. Also add your issue to the **collaboration** milestone. 
