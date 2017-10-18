@@ -58,3 +58,9 @@ You should see the following prompt:
 
 # Getting Started 
 # Working on an Issue
+
+Once you have a 'help wanted' issue you would like to work on, **create a branch off of develop** and begin working on that issue. Please make meaningful commit messages describing what the code you are committing does.
+
+# Creating an Issue
+
+If you have found an issue, you can report it [here](https://github.com/jbkuczma/moose/issues). There are numerous labels to describe what the issue is about, please use them.
