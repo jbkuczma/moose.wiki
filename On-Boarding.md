@@ -1,0 +1,60 @@
+# What is Moose?
+
+Moose is a web application that allows you to stream music with others effortlessly. You can create a room for others to join or join an existing room via that room's join code.
+# Prerequisites 
+**Important**
+
+Before running, please ensure that Node.JS (we have been developing with v8.5.0) and MYSQL (v5.7.10)are installed on your machine. You will need to have a **MYSQL root user with the username 'root' and with a password 'password'**. Our development and testing were performed primarily on macOS Sierra, but the following instructions should work for any *nix system.
+
+You will also need a YouTube search API key to make requests. You can register for an API key [here.](https://console.developers.google.com/apis/credentials) Once on the Google APIs page, click the "Create Credentials" button and select "API key". 
+
+**Once you have a cloned version of the repo come back to this step** 
+
+Edit the following line in server/example.keys.js:
+
+        const my_key = 'YOUR API KEY';
+
+so that it contains the API key you just created. Then rename this file from **example.keys.js** to **keys.js**
+# Installation and Running
+
+1) Download a zip of the repo from GitHub or clone the repo
+
+        git clone https://github.com/jbkuczma/moose.git
+
+2) Move into the project directory
+
+        cd moose
+
+3) Install dependencies for Moose
+
+        npm install
+
+4) Run the shell script to setup the testing database
+
+        sh create_clean_db.sh [root_username] moose
+
+        * You will need to provide a root database user and its password when prompted for the script to work
+        * 1 user will be created
+                * User: test.1
+                * Password: test.1
+        * 1 room will be created
+                * Room name: SaturdaysAreForTheBoys
+                * Room Code: 4444  
+
+5) Start Moose
+
+        npm start
+
+You should see the following prompt:
+
+        Moose started on port 3000
+        Visit localhost:3000/login or [Your IP Address]:3000/login
+
+**The following routes can be visited after following the above steps:**
+
+         localhost:3000/login
+         localhost:3000/rooms
+         localhost:3000/room/[A Room Code]
+
+# Getting Started 
+# Working on an Issue
