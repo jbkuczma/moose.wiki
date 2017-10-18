@@ -59,8 +59,8 @@ You should see the following prompt:
 # Getting Started 
 # Working on an Issue
 
-Once you have a 'help wanted' issue you would like to work on, **create a branch off of develop** and begin working on that issue. Please make meaningful commit messages describing what the code you are committing does.
+Once you have a 'help wanted' issue you would like to work on, **create a branch off of develop** and begin working on that issue. Please make meaningful commit messages describing what the code you are committing does. When you believe you have completed your issue, you will need to create a pull request. The base branch for your pull request will be **develop**. Add @jbkuczma, @Rmiller1673, @deankostorowski as reviewers, add yourself as the assignee, and under milestone add the **collaboration** milestone. 
 
 # Creating an Issue
 
-If you have found an issue, you can report it [here](https://github.com/jbkuczma/moose/issues). There are numerous labels to describe what the issue is about, please use them.
+If you have found an issue, you can report it [here](https://github.com/jbkuczma/moose/issues). There are numerous labels to describe what the issue is about, please use them. Also add your issue to the **collaboration** milestone.
